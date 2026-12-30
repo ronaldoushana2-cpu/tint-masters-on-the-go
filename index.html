@@ -21,7 +21,6 @@
   --white:#f5f6f8;
   --muted:#969ba5;
   --line:rgba(255,255,255,.12);
-  --accent:#e5e8ed;
 }
 
 * {
@@ -30,9 +29,7 @@
   padding:0;
 }
 
-html {
-  scroll-behavior:smooth;
-}
+html { scroll-behavior:smooth; }
 
 body {
   background:var(--black);
@@ -68,9 +65,7 @@ button,input,select,textarea {
   font-weight:700;
 }
 
-.section {
-  padding:100px 0;
-}
+.section { padding:100px 0; }
 
 .section-heading {
   max-width:650px;
@@ -123,8 +118,6 @@ header {
   text-transform:uppercase;
 }
 
-/* CIRCULAR LOGO */
-
 .brand img {
   width:48px;
   height:48px;
@@ -150,9 +143,7 @@ header {
   transition:.25s;
 }
 
-.nav-links a:hover {
-  color:white;
-}
+.nav-links a:hover { color:white; }
 
 .nav-cta {
   border:1px solid rgba(255,255,255,.5);
@@ -191,9 +182,7 @@ header {
   max-width:720px;
 }
 
-.hero .eyebrow {
-  margin-bottom:22px;
-}
+.hero .eyebrow { margin-bottom:22px; }
 
 .hero h1 {
   font-family:'Barlow Condensed',sans-serif;
@@ -256,7 +245,7 @@ header {
   color:#08090b;
 }
 
-/* INTRO STRIP */
+/* SERVICE STRIP */
 
 .service-strip {
   background:#111318;
@@ -279,9 +268,7 @@ header {
   letter-spacing:1px;
 }
 
-.strip-item:last-child {
-  border-right:0;
-}
+.strip-item:last-child { border-right:0; }
 
 /* ABOUT */
 
@@ -329,9 +316,7 @@ header {
 
 /* SERVICES */
 
-.services {
-  background:#101216;
-}
+.services { background:#101216; }
 
 .services-grid {
   display:grid;
@@ -374,9 +359,7 @@ header {
 
 /* FILM */
 
-.film-section {
-  padding:70px 0;
-}
+.film-section { padding:70px 0; }
 
 .film-box {
   border:1px solid var(--line);
@@ -405,7 +388,7 @@ header {
 
 .gallery-grid {
   display:grid;
-  grid-template-columns:repeat(3,1fr);
+  grid-template-columns:repeat(4,minmax(0,1fr));
   gap:17px;
 }
 
@@ -418,24 +401,22 @@ header {
 
 .gallery-card img {
   width:100%;
-  height:310px;
+  height:260px;
   object-fit:cover;
   transition:transform .6s;
 }
 
-.gallery-card:hover img {
-  transform:scale(1.06);
-}
+.gallery-card:hover img { transform:scale(1.06); }
 
 .gallery-label {
   position:absolute;
   bottom:0;
   left:0;
   width:100%;
-  padding:36px 19px 17px;
+  padding:36px 15px 17px;
   background:linear-gradient(transparent,rgba(0,0,0,.9));
   font-family:'Barlow Condensed',sans-serif;
-  font-size:22px;
+  font-size:20px;
   text-transform:uppercase;
   letter-spacing:1px;
 }
@@ -466,8 +447,6 @@ header {
   text-transform:uppercase;
 }
 
-/* HEADLINERS */
-
 .headliner-grid {
   display:grid;
   grid-template-columns:1fr 1fr;
@@ -476,9 +455,7 @@ header {
 
 /* QUOTE REQUEST */
 
-.contact-section {
-  background:#101216;
-}
+.contact-section { background:#101216; }
 
 .contact-layout {
   display:grid;
@@ -524,9 +501,7 @@ header {
   gap:8px;
 }
 
-.form-field.full {
-  grid-column:1/-1;
-}
+.form-field.full { grid-column:1/-1; }
 
 .form-field label {
   font-size:10px;
@@ -554,9 +529,7 @@ header {
   border-color:#cbd0d9;
 }
 
-.form-field select option {
-  background:#101216;
-}
+.form-field select option { background:#101216; }
 
 .form-field textarea {
   min-height:115px;
@@ -654,43 +627,29 @@ footer {
 
 /* RESPONSIVE */
 
-@media(max-width:850px) {
-  .nav-links {
-    gap:15px;
-  }
+@media(max-width:1000px) {
+  .gallery-grid { grid-template-columns:repeat(3,1fr); }
+}
 
-  .nav-links a {
-    font-size:10px;
-  }
+@media(max-width:850px) {
+  .nav-links { gap:15px; }
+  .nav-links a { font-size:10px; }
 
   .about-grid,
   .contact-layout {
     grid-template-columns:1fr;
   }
 
-  .services-grid {
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .gallery-grid {
-    grid-template-columns:repeat(2,1fr);
-  }
+  .services-grid { grid-template-columns:repeat(2,1fr); }
+  .gallery-grid { grid-template-columns:repeat(2,1fr); }
 }
 
 @media(max-width:650px) {
-  .section {
-    padding:75px 0;
-  }
+  .section { padding:75px 0; }
 
-  .nav {
-    min-height:72px;
-  }
+  .nav { min-height:72px; }
 
-  .brand {
-    font-size:21px;
-  }
-
-  /* MOBILE CIRCULAR LOGO */
+  .brand { font-size:21px; }
 
   .brand img {
     width:40px;
@@ -700,13 +659,8 @@ footer {
     aspect-ratio:1 / 1;
   }
 
-  .menu-toggle {
-    display:block;
-  }
-
-  .nav-cta {
-    display:none;
-  }
+  .menu-toggle { display:block; }
+  .nav-cta { display:none; }
 
   .nav-links {
     display:none;
@@ -721,14 +675,8 @@ footer {
     align-items:flex-start;
   }
 
-  .nav-links.open {
-    display:flex;
-  }
-
-  .nav-links a {
-    font-size:13px;
-    padding:8px 0;
-  }
+  .nav-links.open { display:flex; }
+  .nav-links a { font-size:13px; padding:8px 0; }
 
   .hero {
     min-height:700px;
@@ -736,17 +684,10 @@ footer {
     background-position:58% center;
   }
 
-  .hero h1 {
-    font-size:75px;
-  }
+  .hero h1 { font-size:75px; }
+  .hero p { font-size:13px; }
 
-  .hero p {
-    font-size:13px;
-  }
-
-  .strip-inner {
-    grid-template-columns:repeat(2,1fr);
-  }
+  .strip-inner { grid-template-columns:repeat(2,1fr); }
 
   .strip-item {
     border-bottom:1px solid var(--line);
@@ -759,13 +700,8 @@ footer {
     height:340px;
   }
 
-  .services-grid {
-    grid-template-columns:1fr;
-  }
-
-  .service-card {
-    min-height:185px;
-  }
+  .services-grid { grid-template-columns:1fr; }
+  .service-card { min-height:185px; }
 
   .film-box {
     padding:27px;
@@ -774,13 +710,11 @@ footer {
   }
 
   .gallery-grid {
-    grid-template-columns:1fr 1fr;
+    grid-template-columns:repeat(2,minmax(0,1fr));
     gap:10px;
   }
 
-  .gallery-card img {
-    height:210px;
-  }
+  .gallery-card img { height:210px; }
 
   .gallery-label {
     font-size:17px;
@@ -792,9 +726,7 @@ footer {
     grid-template-columns:1fr;
   }
 
-  .wrap-card img {
-    height:270px;
-  }
+  .wrap-card img { height:270px; }
 
   .contact-form {
     grid-template-columns:1fr;
@@ -807,13 +739,8 @@ footer {
     grid-column:1;
   }
 
-  .category-grid {
-    grid-template-columns:1fr 1fr;
-  }
-
-  .category-option img {
-    height:95px;
-  }
+  .category-grid { grid-template-columns:1fr 1fr; }
+  .category-option img { height:95px; }
 
   .footer-inner {
     flex-direction:column;
@@ -852,7 +779,7 @@ footer {
   <div class="container">
     <div class="hero-content">
       <div class="eyebrow">Turlock, California & Surrounding Areas</div>
-      <h1>Elevate <span>Your Ride.</span></h1>
+      <h1>Driven <span>By Detail.</span></h1>
       <p>
         Premium automotive and residential window tinting, custom wraps,
         headliner upgrades and more. Quality work with attention to every detail.
@@ -984,13 +911,13 @@ footer {
       </div>
 
       <div class="gallery-card">
-        <img src="C8.before.tint.jpeg" alt="C8 before tint installation">
-        <div class="gallery-label">Before Installation</div>
+        <img src="C8.before.tint.jpeg" alt="C8 before tint">
+        <div class="gallery-label">Before Tint</div>
       </div>
 
       <div class="gallery-card">
-        <img src="C8.after.tint.jpeg" alt="C8 after tint installation">
-        <div class="gallery-label">Finished Installation</div>
+        <img src="C8.after.tint.jpeg" alt="C8 after tint">
+        <div class="gallery-label">After Tint</div>
       </div>
 
       <div class="gallery-card">
@@ -1006,6 +933,11 @@ footer {
       <div class="gallery-card">
         <img src="Purple.hellcat.tint.jpeg" alt="Purple vehicle with window tint">
         <div class="gallery-label">Premium Window Tint</div>
+      </div>
+
+      <div class="gallery-card">
+        <img src="Truck.tint.jpeg" alt="Truck with professional window tint">
+        <div class="gallery-label">Truck Tint</div>
       </div>
 
     </div>
