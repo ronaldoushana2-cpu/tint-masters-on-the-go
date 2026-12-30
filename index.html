@@ -6,8 +6,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#08090b">
 
-<title>Tint Masters On The Go | Premium Automotive Customization</title>
-<meta name="description" content="Tint Masters On The Go offers automotive window tinting, vehicle wraps, headlight restoration, and starlight headliner installations.">
+<title>Tint Masters On The Go | Automotive Customization</title>
+<meta name="description" content="Automotive window tinting, vehicle wraps, headlight restoration, headliner replacement, and starlight headliner installations.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -331,13 +331,13 @@ header {
 
 .services-grid {
   display:grid;
-  grid-template-columns:repeat(4,1fr);
+  grid-template-columns:repeat(3,1fr);
   gap:15px;
   margin-top:45px;
 }
 
 .service-card {
-  min-height:295px;
+  min-height:270px;
   padding:28px 23px;
   background:#191c22;
   border:1px solid var(--line);
@@ -426,17 +426,40 @@ header {
   margin:7px 0 23px;
 }
 
-/* GALLERY */
+/* GALLERIES */
 
 .gallery-section {
   background:var(--black);
+}
+
+.gallery-block {
+  margin-top:55px;
+}
+
+.gallery-block + .gallery-block {
+  margin-top:85px;
+  padding-top:65px;
+  border-top:1px solid var(--line);
+}
+
+.gallery-block h3 {
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:34px;
+  text-transform:uppercase;
+  margin-bottom:10px;
+}
+
+.gallery-block > p {
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.8;
 }
 
 .gallery-grid {
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:18px;
-  margin-top:42px;
+  margin-top:25px;
 }
 
 .gallery-card {
@@ -471,9 +494,10 @@ header {
 
 .gallery-tint {
   height:400px;
-  margin-top:18px;
+  margin-top:25px;
   overflow:hidden;
   position:relative;
+  background:#171a20;
 }
 
 .gallery-tint img {
@@ -739,7 +763,7 @@ footer {
   }
 
   .service-card {
-    min-height:230px;
+    min-height:225px;
   }
 
   .service-card h3 {
@@ -815,6 +839,8 @@ footer {
 
 <main>
 
+<!-- HERO -->
+
 <section class="hero" id="home">
   <div class="container">
     <div class="hero-content reveal">
@@ -844,14 +870,18 @@ footer {
   </div>
 </section>
 
+<!-- SERVICE STRIP -->
+
 <div class="intro-strip">
   <div class="container strip-inner">
     <div class="strip-item"><span>01 /</span> Window Tint</div>
     <div class="strip-item"><span>02 /</span> Vehicle Wraps</div>
     <div class="strip-item"><span>03 /</span> Headlight Restoration</div>
-    <div class="strip-item"><span>04 /</span> Starlight Headliners</div>
+    <div class="strip-item"><span>04 /</span> Headliner Upgrades</div>
   </div>
 </div>
+
+<!-- ABOUT -->
 
 <section class="section" id="about">
   <div class="container about-grid">
@@ -869,14 +899,16 @@ footer {
 
       <p>
         Whether you're looking for a darker, more refined look, a completely
-        different exterior style, or a custom interior upgrade, we're here
-        to help bring your vision to life.
+        different exterior style, a refreshed headliner, or a custom interior
+        upgrade, we're here to help bring your vision to life.
       </p>
 
       <a href="#contact" class="btn">Start Your Project</a>
     </div>
   </div>
 </section>
+
+<!-- SERVICES -->
 
 <section class="section services-section" id="services">
   <div class="container">
@@ -889,6 +921,7 @@ footer {
     </p>
 
     <div class="services-grid">
+
       <article class="service-card reveal">
         <div class="service-number">01</div>
         <div class="service-arrow">↗</div>
@@ -913,12 +946,22 @@ footer {
       <article class="service-card reveal">
         <div class="service-number">04</div>
         <div class="service-arrow">↗</div>
-        <h3>Starlight Headliners</h3>
-        <p>Add a custom interior touch with a star-inspired headliner installation.</p>
+        <h3>Headliner Replacement</h3>
+        <p>Refresh your vehicle's interior with a replacement headliner and a clean, updated finish.</p>
       </article>
+
+      <article class="service-card reveal">
+        <div class="service-number">05</div>
+        <div class="service-arrow">↗</div>
+        <h3>Starlight Headliners</h3>
+        <p>Upgrade your interior with a custom star-inspired headliner installation.</p>
+      </article>
+
     </div>
   </div>
 </section>
+
+<!-- WINDOW TINT -->
 
 <section class="tint-feature">
   <div class="tint-image"></div>
@@ -939,38 +982,83 @@ footer {
   </div>
 </section>
 
+<!-- GALLERY -->
+
 <section class="section gallery-section" id="gallery">
   <div class="container">
-    <div class="eyebrow reveal">The Transformation</div>
-    <h2 class="heading reveal">See The Difference.</h2>
+
+    <div class="eyebrow reveal">Real Vehicle Projects</div>
+    <h2 class="heading reveal">The Details Make The Difference.</h2>
 
     <p class="description reveal">
-      Explore vehicle styling and customization. Ask about available
-      wrap colors, finishes, and options for your own project.
+      Explore vehicle styling and interior customization.
+      Ask about available options for your own project.
     </p>
 
-    <div class="gallery-grid">
-      <div class="gallery-card reveal">
-        <img src="Before.wrap.jpeg" alt="Vehicle before wrap">
-        <div class="gallery-label">Before</div>
-      </div>
+    <!-- WRAP GALLERY -->
 
-      <div class="gallery-card reveal">
-        <img src="After.wrap.jpeg" alt="Vehicle after wrap">
-        <div class="gallery-label">After</div>
+    <div class="gallery-block">
+      <div class="eyebrow reveal">Exterior Customization</div>
+      <h3 class="reveal">Vehicle Wrap Transformation</h3>
+      <p class="reveal">Before and after vehicle wrap photos.</p>
+
+      <div class="gallery-grid">
+
+        <div class="gallery-card reveal">
+          <img src="Before.wrap.jpeg" alt="Vehicle before wrap">
+          <div class="gallery-label">Before</div>
+        </div>
+
+        <div class="gallery-card reveal">
+          <img src="After.wrap.jpeg" alt="Vehicle after wrap">
+          <div class="gallery-label">After</div>
+        </div>
+
       </div>
     </div>
 
-    <div class="gallery-tint reveal">
-      <img src="Tinted.car.jpeg" alt="Tinted vehicle">
-      <div class="gallery-label">Automotive Window Tint</div>
+    <!-- HEADLINER GALLERY -->
+
+    <div class="gallery-block">
+      <div class="eyebrow reveal">Interior Customization</div>
+      <h3 class="reveal">Headliner Transformation</h3>
+      <p class="reveal">Headliner replacement and interior upgrade photos.</p>
+
+      <div class="gallery-grid">
+
+        <div class="gallery-card reveal">
+          <img src="Headliner.before.jpeg" alt="Vehicle headliner before replacement">
+          <div class="gallery-label">Before</div>
+        </div>
+
+        <div class="gallery-card reveal">
+          <img src="Headliner.after.jpeg" alt="Vehicle headliner after installation">
+          <div class="gallery-label">After</div>
+        </div>
+
+      </div>
     </div>
 
-    <div style="margin-top:30px;text-align:center;">
+    <!-- WINDOW TINT PHOTO -->
+
+    <div class="gallery-block">
+      <div class="eyebrow reveal">Window Tinting</div>
+      <h3 class="reveal">A Cleaner Finish.</h3>
+
+      <div class="gallery-tint reveal">
+        <img src="Tinted.car.jpeg" alt="Vehicle with automotive window tint">
+        <div class="gallery-label">Automotive Window Tint</div>
+      </div>
+    </div>
+
+    <div style="margin-top:35px;text-align:center;">
       <a href="#contact" class="btn btn-outline">Customize Your Vehicle</a>
     </div>
+
   </div>
 </section>
+
+<!-- WHY US -->
 
 <section class="section why-section">
   <div class="container">
@@ -978,6 +1066,7 @@ footer {
     <h2 class="heading reveal">Details Matter.</h2>
 
     <div class="why-grid">
+
       <div class="why-item reveal">
         <h3>Personalized Style</h3>
         <p>Your vehicle, your vision. Explore customization options that fit the look you're going for.</p>
@@ -992,22 +1081,30 @@ footer {
         <h3>Quote Before You Start</h3>
         <p>Tell us about your vehicle and what you want done. We'll help you get started with a project quote.</p>
       </div>
+
     </div>
   </div>
 </section>
 
+<!-- CALL TO ACTION -->
+
 <section class="quote-section">
   <div class="eyebrow">Your Vehicle. Your Style.</div>
   <h2>Ready For A Different Look?</h2>
+
   <p>
     Tell us what you're looking to upgrade. Let's talk about your next
     automotive customization project.
   </p>
+
   <a href="#contact" class="btn">Get Your Quote</a>
 </section>
 
+<!-- CONTACT -->
+
 <section class="section" id="contact">
   <div class="container">
+
     <div class="eyebrow reveal">Let's Get Started</div>
     <h2 class="heading reveal">Request A Quote.</h2>
 
@@ -1016,11 +1113,14 @@ footer {
     </p>
 
     <div class="contact-grid">
+
       <div class="contact-details reveal">
+
         <h3>Tint Masters On The Go</h3>
         <p>
           Automotive customization made personal. Reach out about window
-          tinting, vehicle wraps, headlight restoration, or starlight headliners.
+          tinting, vehicle wraps, headlight restoration, headliner replacement,
+          or starlight headliner installations.
         </p>
 
         <h3>Service Area</h3>
@@ -1034,10 +1134,13 @@ footer {
           Every vehicle and project is different. Request a quote for
           available services and options.
         </p>
+
       </div>
 
       <form class="contact-form" id="quoteForm">
+
         <input type="text" id="customerName" placeholder="Your Name" required>
+
         <input type="tel" id="customerPhone" placeholder="Phone Number" required>
 
         <input type="text" id="vehicle" placeholder="Vehicle (Year / Make / Model)" required>
@@ -1047,7 +1150,8 @@ footer {
           <option>Window Tinting</option>
           <option>Vehicle Wrap</option>
           <option>Headlight Restoration</option>
-          <option>Starlight Headliner</option>
+          <option>Headliner Replacement</option>
+          <option>Starlight Headliner Installation</option>
           <option>Multiple Services</option>
           <option>Other</option>
         </select>
@@ -1055,6 +1159,7 @@ footer {
         <textarea id="details" placeholder="Tell us more about your project..."></textarea>
 
         <button type="submit" class="btn">Prepare Quote Request</button>
+
       </form>
     </div>
   </div>
@@ -1062,14 +1167,18 @@ footer {
 
 </main>
 
+<!-- FOOTER -->
+
 <footer>
   <div class="container footer-inner">
+
     <div>
       <div class="footer-brand">TINT MASTERS <span>ON THE GO</span></div>
       <p>Automotive Styling & Customization</p>
     </div>
 
     <p>© <span id="year"></span> Tint Masters On The Go. All rights reserved.</p>
+
   </div>
 </footer>
 
