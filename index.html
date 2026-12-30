@@ -4,9 +4,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08090b">
 
-<title>Tint Masters On The Go | Automotive Customization</title>
-<meta name="description" content="Tint Masters On The Go offers automotive window tinting, vehicle wraps, headlight restoration, and starlight headliner installations. Request your custom quote today.">
+<title>Tint Masters On The Go | Premium Automotive Customization</title>
+<meta name="description" content="Tint Masters On The Go offers automotive window tinting, vehicle wraps, headlight restoration, and starlight headliner installations.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,758 +15,775 @@
 
 <style>
 :root {
-  --black: #08090b;
-  --dark: #101216;
-  --panel: #171a20;
-  --silver: #c7cbd1;
-  --white: #f5f6f7;
-  --muted: #a0a5ad;
-  --accent: #d7dce2;
-  --line: rgba(255,255,255,.12);
+  --black:#08090b;
+  --dark:#101216;
+  --panel:#191c22;
+  --silver:#c9cdd3;
+  --white:#f5f6f7;
+  --muted:#a2a7b0;
+  --line:rgba(255,255,255,.13);
 }
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
 }
 
 html {
-  scroll-behavior: smooth;
+  scroll-behavior:smooth;
 }
 
 body {
-  background: var(--black);
-  color: var(--white);
-  font-family: 'DM Sans', sans-serif;
-  overflow-x: hidden;
+  background:var(--black);
+  color:var(--white);
+  font-family:'DM Sans',sans-serif;
+  overflow-x:hidden;
 }
 
 a {
-  color: inherit;
-  text-decoration: none;
+  color:inherit;
+  text-decoration:none;
 }
 
-button {
-  font: inherit;
+button,input,select,textarea {
+  font:inherit;
 }
 
 .container {
-  width: min(1160px, 90%);
-  margin: auto;
-}
-
-.eyebrow {
-  color: var(--silver);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 3px;
-  text-transform: uppercase;
+  width:min(1160px,90%);
+  margin:auto;
 }
 
 .section {
-  padding: 105px 0;
+  padding:105px 0;
 }
 
-.section-heading {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: clamp(40px, 6vw, 66px);
-  line-height: .98;
-  text-transform: uppercase;
-  margin: 13px 0 18px;
+.eyebrow {
+  color:var(--silver);
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:3px;
+  text-transform:uppercase;
 }
 
-.section-description {
-  color: var(--muted);
-  line-height: 1.8;
-  max-width: 620px;
-  font-size: 14px;
+.heading {
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(42px,6vw,68px);
+  line-height:.95;
+  text-transform:uppercase;
+  margin:14px 0 20px;
+}
+
+.description {
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.9;
+  max-width:650px;
 }
 
 .btn {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  padding: 15px 25px;
-  background: var(--white);
-  color: #08090b;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  border: 1px solid var(--white);
-  transition: .3s;
-  cursor: pointer;
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  padding:15px 25px;
+  background:#f5f6f7;
+  color:#08090b;
+  border:1px solid #f5f6f7;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  transition:.3s;
+  cursor:pointer;
 }
 
 .btn:hover {
-  background: transparent;
-  color: white;
+  background:transparent;
+  color:white;
 }
 
 .btn-outline {
-  background: transparent;
-  color: white;
-  border-color: rgba(255,255,255,.4);
+  background:transparent;
+  color:white;
+  border-color:rgba(255,255,255,.4);
 }
 
 .btn-outline:hover {
-  background: white;
-  color: black;
+  background:white;
+  color:black;
 }
 
-/* NAVIGATION */
+/* HEADER */
 
 header {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 20;
-  border-bottom: 1px solid rgba(255,255,255,.13);
-  background: rgba(5,6,8,.45);
-  backdrop-filter: blur(12px);
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  z-index:20;
+  background:rgba(5,6,8,.55);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
 }
 
 .nav {
-  height: 88px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  height:88px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
 }
 
 .brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
+  display:flex;
+  align-items:center;
+  gap:12px;
 }
 
 .brand img {
-  width: 62px;
-  height: 62px;
-  object-fit: contain;
+  width:60px;
+  height:60px;
+  object-fit:contain;
 }
 
 .brand-name {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 22px;
-  font-weight: 800;
-  text-transform: uppercase;
-  line-height: 1;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:23px;
+  font-weight:800;
+  line-height:1;
+  text-transform:uppercase;
 }
 
 .brand-name span {
-  display: block;
-  font-size: 10px;
-  color: var(--silver);
-  letter-spacing: 3px;
-  margin-top: 5px;
+  display:block;
+  font-size:10px;
+  color:var(--silver);
+  letter-spacing:3px;
+  margin-top:5px;
 }
 
 .nav-links {
-  display: flex;
-  align-items: center;
-  gap: 29px;
+  display:flex;
+  align-items:center;
+  gap:28px;
 }
 
 .nav-links a {
-  color: #d4d6da;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  transition: .3s;
+  color:#d4d6da;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  transition:.3s;
 }
 
 .nav-links a:hover {
-  color: white;
+  color:white;
 }
 
-.nav-cta {
-  padding: 12px 18px;
-  background: white;
-  color: black !important;
+.nav-links .nav-cta {
+  background:white;
+  color:black;
+  padding:12px 18px;
 }
 
 .menu-toggle {
-  display: none;
-  background: none;
-  border: none;
-  color: white;
-  font-size: 28px;
-  cursor: pointer;
+  display:none;
+  background:none;
+  border:0;
+  color:white;
+  font-size:29px;
+  cursor:pointer;
 }
 
 /* HERO */
 
 .hero {
-  min-height: 760px;
-  height: 100vh;
-  max-height: 920px;
-  display: flex;
-  align-items: center;
-  position: relative;
+  min-height:760px;
+  height:100vh;
+  max-height:920px;
+  display:flex;
+  align-items:center;
+  position:relative;
   background:
-    linear-gradient(90deg, rgba(3,4,6,.94) 0%, rgba(3,4,6,.72) 43%, rgba(3,4,6,.12) 100%),
-    linear-gradient(0deg, rgba(3,4,6,.85), transparent 45%),
-    url('2.cool.cars.jpeg') center 48% / cover no-repeat;
+    linear-gradient(90deg,rgba(3,4,6,.94),rgba(3,4,6,.65) 48%,rgba(3,4,6,.12)),
+    linear-gradient(0deg,rgba(3,4,6,.75),transparent 55%),
+    url('2.cool.cars.jpeg') center 48%/cover no-repeat;
 }
 
 .hero-content {
-  padding-top: 75px;
-  max-width: 690px;
-  position: relative;
-  z-index: 2;
-}
-
-.hero .eyebrow {
-  margin-bottom: 22px;
+  max-width:700px;
+  padding-top:75px;
+  position:relative;
+  z-index:2;
 }
 
 .hero h1 {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: clamp(62px, 9.5vw, 112px);
-  line-height: .84;
-  font-weight: 900;
-  text-transform: uppercase;
-  letter-spacing: -2px;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(65px,9.5vw,115px);
+  line-height:.83;
+  font-weight:900;
+  text-transform:uppercase;
+  letter-spacing:-2px;
+  margin-top:22px;
 }
 
 .hero h1 span {
-  color: var(--silver);
-  display: block;
+  display:block;
+  color:var(--silver);
 }
 
 .hero p {
-  max-width: 490px;
-  margin: 27px 0 32px;
-  color: #c4c6ca;
-  font-size: 14px;
-  line-height: 1.9;
+  color:#c4c6ca;
+  max-width:490px;
+  margin:28px 0 32px;
+  font-size:14px;
+  line-height:1.9;
 }
 
 .hero-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 13px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:13px;
 }
 
 .hero-bottom {
-  position: absolute;
-  bottom: 35px;
-  left: 5%;
-  right: 5%;
-  display: flex;
-  justify-content: space-between;
-  color: rgba(255,255,255,.7);
-  font-size: 10px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
+  position:absolute;
+  bottom:35px;
+  left:5%;
+  right:5%;
+  display:flex;
+  justify-content:space-between;
+  color:rgba(255,255,255,.7);
+  font-size:10px;
+  letter-spacing:2px;
+  text-transform:uppercase;
 }
 
-/* INTRO STRIP */
+/* SERVICE STRIP */
 
 .intro-strip {
-  background: #d9dde2;
-  color: #090a0c;
-  padding: 25px 0;
+  background:#d9dde2;
+  color:#090a0c;
+  padding:25px 0;
 }
 
 .strip-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:20px;
 }
 
 .strip-item {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 20px;
-  font-weight: 700;
-  text-transform: uppercase;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:20px;
+  font-weight:700;
+  text-transform:uppercase;
 }
 
 .strip-item span {
-  color: #626873;
-  margin-right: 10px;
+  color:#626873;
+  margin-right:10px;
 }
 
 /* ABOUT */
 
 .about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 70px;
-  align-items: center;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:70px;
+  align-items:center;
 }
 
 .about-visual {
-  min-height: 430px;
-  position: relative;
+  min-height:440px;
   background:
-    linear-gradient(0deg, rgba(0,0,0,.25), transparent),
-    url('Tinted.car.jpeg') center / cover no-repeat;
+    linear-gradient(0deg,rgba(0,0,0,.35),transparent),
+    url('Tinted.car.jpeg') center/cover no-repeat;
+  position:relative;
 }
 
 .about-visual::after {
-  content: "TINT MASTERS";
-  position: absolute;
-  bottom: 24px;
-  left: 25px;
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 32px;
-  font-weight: 800;
-  letter-spacing: 2px;
+  content:"TINT MASTERS";
+  position:absolute;
+  bottom:25px;
+  left:25px;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:34px;
+  font-weight:800;
+  letter-spacing:2px;
 }
 
 .about-copy p {
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.9;
-  margin-bottom: 22px;
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.9;
+  margin-bottom:22px;
 }
 
 /* SERVICES */
 
 .services-section {
-  background: #101216;
+  background:#101216;
 }
 
 .services-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 15px;
-  margin-top: 45px;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+  margin-top:45px;
 }
 
 .service-card {
-  min-height: 290px;
-  padding: 28px 23px;
-  background: #191c22;
-  border: 1px solid var(--line);
-  position: relative;
-  transition: .35s;
+  min-height:295px;
+  padding:28px 23px;
+  background:#191c22;
+  border:1px solid var(--line);
+  position:relative;
+  transition:.35s;
 }
 
 .service-card:hover {
-  transform: translateY(-7px);
-  border-color: rgba(255,255,255,.5);
-  background: #20242b;
+  transform:translateY(-7px);
+  border-color:rgba(255,255,255,.55);
+  background:#20242b;
 }
 
 .service-number {
-  color: #858b94;
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 17px;
-}
-
-.service-card h3 {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 29px;
-  text-transform: uppercase;
-  margin: 62px 0 12px;
-  line-height: 1;
-}
-
-.service-card p {
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.8;
+  color:#858b94;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:17px;
 }
 
 .service-arrow {
-  position: absolute;
-  right: 23px;
-  top: 25px;
-  font-size: 21px;
-  color: var(--silver);
+  position:absolute;
+  right:23px;
+  top:25px;
+  font-size:21px;
+  color:var(--silver);
+}
+
+.service-card h3 {
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:29px;
+  text-transform:uppercase;
+  margin:62px 0 12px;
+  line-height:1;
+}
+
+.service-card p {
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.8;
 }
 
 /* TINT FEATURE */
 
 .tint-feature {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  min-height: 530px;
-  background: #171a20;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  min-height:530px;
+  background:#171a20;
 }
 
 .tint-image {
-  background: url('Tinted.car.jpeg') center / cover no-repeat;
-  min-height: 420px;
+  background:url('Tinted.car.jpeg') center/cover no-repeat;
+  min-height:420px;
 }
 
 .tint-copy {
-  padding: 70px 9%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  padding:70px 9%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
 }
 
 .tint-copy h2 {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: clamp(40px, 5vw, 60px);
-  text-transform: uppercase;
-  line-height: .95;
-  margin: 16px 0 20px;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(42px,5vw,65px);
+  text-transform:uppercase;
+  line-height:.95;
+  margin:16px 0 20px;
 }
 
 .tint-copy p {
-  color: var(--muted);
-  line-height: 1.9;
-  font-size: 13px;
-  margin-bottom: 17px;
+  color:var(--muted);
+  line-height:1.9;
+  font-size:13px;
+  margin-bottom:17px;
 }
 
 .tint-label {
-  display: inline-block;
-  border: 1px solid rgba(255,255,255,.28);
-  padding: 12px 16px;
-  width: fit-content;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 1px;
-  margin: 7px 0 23px;
+  display:inline-block;
+  border:1px solid rgba(255,255,255,.28);
+  padding:12px 16px;
+  width:fit-content;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:1px;
+  margin:7px 0 23px;
 }
 
-/* BEFORE AND AFTER */
+/* GALLERY */
 
-.before-after {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 18px;
-  margin-top: 42px;
+.gallery-section {
+  background:var(--black);
 }
 
-.compare-card {
-  position: relative;
-  height: 390px;
-  overflow: hidden;
-  background: #171a20;
+.gallery-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+  margin-top:42px;
 }
 
-.compare-card img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform .7s;
+.gallery-card {
+  height:390px;
+  overflow:hidden;
+  position:relative;
+  background:#171a20;
 }
 
-.compare-card:hover img {
-  transform: scale(1.045);
+.gallery-card img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .7s;
 }
 
-.compare-label {
-  position: absolute;
-  bottom: 18px;
-  left: 18px;
-  background: rgba(0,0,0,.8);
-  padding: 11px 16px;
-  font-size: 11px;
-  letter-spacing: 2px;
-  font-weight: 800;
-  text-transform: uppercase;
+.gallery-card:hover img {
+  transform:scale(1.05);
+}
+
+.gallery-label {
+  position:absolute;
+  bottom:18px;
+  left:18px;
+  background:rgba(0,0,0,.83);
+  padding:11px 16px;
+  font-size:11px;
+  letter-spacing:2px;
+  font-weight:800;
+  text-transform:uppercase;
+}
+
+.gallery-tint {
+  height:400px;
+  margin-top:18px;
+  overflow:hidden;
+  position:relative;
+}
+
+.gallery-tint img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .7s;
+}
+
+.gallery-tint:hover img {
+  transform:scale(1.04);
 }
 
 /* WHY US */
 
 .why-section {
-  background: #111318;
+  background:#111318;
 }
 
 .why-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 35px;
-  margin-top: 45px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:35px;
+  margin-top:45px;
 }
 
 .why-item {
-  border-top: 1px solid rgba(255,255,255,.3);
-  padding-top: 23px;
+  border-top:1px solid rgba(255,255,255,.3);
+  padding-top:23px;
 }
 
 .why-item h3 {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 27px;
-  text-transform: uppercase;
-  margin-bottom: 12px;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:28px;
+  text-transform:uppercase;
+  margin-bottom:12px;
 }
 
 .why-item p {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.8;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.8;
 }
 
-/* QUOTE */
+/* QUOTE BANNER */
 
 .quote-section {
   background:
-    linear-gradient(90deg, rgba(4,5,7,.96), rgba(4,5,7,.72)),
-    url('2.cool.cars.jpeg') center / cover fixed;
-  text-align: center;
-  padding: 110px 20px;
+    linear-gradient(90deg,rgba(4,5,7,.96),rgba(4,5,7,.72)),
+    url('2.cool.cars.jpeg') center/cover no-repeat;
+  text-align:center;
+  padding:110px 20px;
 }
 
 .quote-section h2 {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: clamp(46px, 7vw, 78px);
-  line-height: .95;
-  text-transform: uppercase;
-  max-width: 750px;
-  margin: 15px auto 20px;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:clamp(46px,7vw,78px);
+  line-height:.95;
+  text-transform:uppercase;
+  max-width:750px;
+  margin:15px auto 20px;
 }
 
 .quote-section p {
-  color: #c0c3c8;
-  max-width: 510px;
-  margin: 0 auto 28px;
-  font-size: 13px;
-  line-height: 1.8;
+  color:#c0c3c8;
+  max-width:510px;
+  margin:0 auto 28px;
+  font-size:13px;
+  line-height:1.8;
 }
 
 /* CONTACT */
 
 .contact-grid {
-  display: grid;
-  grid-template-columns: .8fr 1.2fr;
-  gap: 65px;
-  margin-top: 42px;
+  display:grid;
+  grid-template-columns:.8fr 1.2fr;
+  gap:65px;
+  margin-top:42px;
 }
 
 .contact-details p {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.8;
-  margin: 13px 0 25px;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.8;
+  margin:13px 0 25px;
 }
 
 .contact-details h3 {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 23px;
-  text-transform: uppercase;
-  margin-bottom: 6px;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:23px;
+  text-transform:uppercase;
 }
 
 .contact-form {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 13px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:13px;
 }
 
 .contact-form input,
 .contact-form select,
 .contact-form textarea {
-  width: 100%;
-  background: #171a20;
-  color: white;
-  border: 1px solid rgba(255,255,255,.16);
-  padding: 16px;
-  outline: none;
-  font-family: inherit;
-  font-size: 12px;
+  width:100%;
+  background:#171a20;
+  color:white;
+  border:1px solid rgba(255,255,255,.16);
+  padding:16px;
+  outline:none;
+  font-family:inherit;
+  font-size:12px;
 }
 
 .contact-form input:focus,
 .contact-form select:focus,
 .contact-form textarea:focus {
-  border-color: #c7cbd1;
+  border-color:#c7cbd1;
 }
 
 .contact-form select option {
-  background: #171a20;
+  background:#171a20;
 }
 
 .contact-form textarea {
-  grid-column: 1 / -1;
-  min-height: 130px;
-  resize: vertical;
+  grid-column:1/-1;
+  min-height:130px;
+  resize:vertical;
 }
 
 .contact-form button {
-  grid-column: 1 / -1;
-  width: fit-content;
-}
-
-.full {
-  grid-column: 1 / -1;
+  grid-column:1/-1;
+  width:fit-content;
 }
 
 /* FOOTER */
 
 footer {
-  background: #08090b;
-  border-top: 1px solid var(--line);
-  padding: 35px 0;
+  background:#08090b;
+  border-top:1px solid var(--line);
+  padding:35px 0;
 }
 
 .footer-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
 }
 
 .footer-inner p {
-  color: #888e97;
-  font-size: 11px;
-  line-height: 1.7;
+  color:#888e97;
+  font-size:11px;
+  line-height:1.7;
 }
 
 .footer-brand {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 22px;
-  font-weight: 800;
-  text-transform: uppercase;
+  font-family:'Barlow Condensed',sans-serif;
+  font-size:23px;
+  font-weight:800;
+  text-transform:uppercase;
 }
 
 .footer-brand span {
-  color: #aeb4bc;
+  color:#aeb4bc;
 }
 
-/* ANIMATION */
+/* ANIMATIONS */
 
 .reveal {
-  opacity: 0;
-  transform: translateY(25px);
-  transition: opacity .8s ease, transform .8s ease;
+  opacity:0;
+  transform:translateY(25px);
+  transition:opacity .8s ease,transform .8s ease;
 }
 
 .reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
+  opacity:1;
+  transform:translateY(0);
 }
 
-/* MOBILE */
+/* RESPONSIVE */
 
-@media(max-width: 850px) {
+@media(max-width:850px) {
   .nav-links {
-    display: none;
-    position: absolute;
-    top: 88px;
-    left: 0;
-    width: 100%;
-    padding: 25px 5%;
-    background: #101216;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 24px;
-    border-bottom: 1px solid var(--line);
+    display:none;
+    position:absolute;
+    top:88px;
+    left:0;
+    width:100%;
+    padding:25px 5%;
+    background:#101216;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:24px;
+    border-bottom:1px solid var(--line);
   }
 
   .nav-links.active {
-    display: flex;
+    display:flex;
   }
 
   .menu-toggle {
-    display: block;
+    display:block;
   }
 
   .hero {
-    min-height: 720px;
-    background-position: 58% center;
+    min-height:720px;
+    background-position:58% center;
   }
 
   .about-grid,
   .tint-feature,
   .contact-grid {
-    grid-template-columns: 1fr;
-    gap: 35px;
+    grid-template-columns:1fr;
+    gap:35px;
   }
 
   .services-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns:repeat(2,1fr);
   }
 
   .why-grid {
-    grid-template-columns: 1fr;
-    gap: 28px;
+    grid-template-columns:1fr;
+    gap:28px;
   }
 
   .tint-copy {
-    padding: 55px 7%;
+    padding:55px 7%;
   }
 
   .about-visual {
-    min-height: 350px;
-  }
-
-  .hero-bottom {
-    font-size: 8px;
+    min-height:350px;
   }
 }
 
-@media(max-width: 540px) {
+@media(max-width:540px) {
   .section {
-    padding: 75px 0;
+    padding:75px 0;
   }
 
   .brand img {
-    width: 49px;
-    height: 49px;
+    width:49px;
+    height:49px;
   }
 
   .brand-name {
-    font-size: 19px;
+    font-size:19px;
   }
 
   .hero {
-    min-height: 690px;
+    min-height:690px;
   }
 
   .hero h1 {
-    font-size: 68px;
+    font-size:68px;
   }
 
   .hero p {
-    font-size: 13px;
+    font-size:13px;
   }
 
   .services-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns:1fr;
   }
 
   .service-card {
-    min-height: 230px;
+    min-height:230px;
   }
 
   .service-card h3 {
-    margin-top: 45px;
+    margin-top:45px;
   }
 
-  .before-after {
-    grid-template-columns: 1fr;
+  .gallery-grid {
+    grid-template-columns:1fr;
   }
 
-  .compare-card {
-    height: 300px;
+  .gallery-card {
+    height:300px;
+  }
+
+  .gallery-tint {
+    height:300px;
   }
 
   .contact-form {
-    grid-template-columns: 1fr;
+    grid-template-columns:1fr;
   }
 
   .contact-form input,
   .contact-form select,
   .contact-form textarea,
   .contact-form button {
-    grid-column: 1;
+    grid-column:1;
   }
 
   .strip-inner {
-    justify-content: center;
-    text-align: center;
+    justify-content:center;
+    text-align:center;
   }
 
   .strip-item {
-    font-size: 17px;
+    font-size:17px;
+  }
+
+  .hero-bottom {
+    font-size:8px;
   }
 
   .hero-bottom span:last-child {
-    display: none;
+    display:none;
   }
 }
 </style>
@@ -841,7 +859,7 @@ footer {
 
     <div class="about-copy reveal">
       <div class="eyebrow">The Tint Masters Difference</div>
-      <h2 class="section-heading">More Than Just A Better Look.</h2>
+      <h2 class="heading">More Than Just A Better Look.</h2>
 
       <p>
         Your vehicle should stand out for the right reasons. Tint Masters
@@ -863,8 +881,9 @@ footer {
 <section class="section services-section" id="services">
   <div class="container">
     <div class="eyebrow reveal">What We Do</div>
-    <h2 class="section-heading reveal">Built Around Your Vision.</h2>
-    <p class="section-description reveal">
+    <h2 class="heading reveal">Built Around Your Vision.</h2>
+
+    <p class="description reveal">
       Custom automotive services designed to upgrade your vehicle's
       appearance and give it a more personalized finish.
     </p>
@@ -874,7 +893,7 @@ footer {
         <div class="service-number">01</div>
         <div class="service-arrow">↗</div>
         <h3>Window Tinting</h3>
-        <p>Upgrade your vehicle with automotive window tint options and a cleaner, more refined appearance.</p>
+        <p>Explore automotive window film options for a cleaner, more refined appearance.</p>
       </article>
 
       <article class="service-card reveal">
@@ -888,7 +907,7 @@ footer {
         <div class="service-number">03</div>
         <div class="service-arrow">↗</div>
         <h3>Headlight Restoration</h3>
-        <p>Refresh cloudy or aged headlights and improve the overall appearance of your vehicle.</p>
+        <p>Refresh cloudy or aged headlights and improve your vehicle's appearance.</p>
       </article>
 
       <article class="service-card reveal">
@@ -920,29 +939,34 @@ footer {
   </div>
 </section>
 
-<section class="section" id="gallery">
+<section class="section gallery-section" id="gallery">
   <div class="container">
     <div class="eyebrow reveal">The Transformation</div>
-    <h2 class="section-heading reveal">See The Difference.</h2>
+    <h2 class="heading reveal">See The Difference.</h2>
 
-    <p class="section-description reveal">
-      A look at vehicle styling and customization. Ask about the available
+    <p class="description reveal">
+      Explore vehicle styling and customization. Ask about available
       wrap colors, finishes, and options for your own project.
     </p>
 
-    <div class="before-after">
-      <div class="compare-card reveal">
-        <img src="Betore.wrap.jpeg" alt="Vehicle before wrap">
-        <div class="compare-label">Before</div>
+    <div class="gallery-grid">
+      <div class="gallery-card reveal">
+        <img src="Before.wrap.jpeg" alt="Vehicle before wrap">
+        <div class="gallery-label">Before</div>
       </div>
 
-      <div class="compare-card reveal">
+      <div class="gallery-card reveal">
         <img src="After.wrap.jpeg" alt="Vehicle after wrap">
-        <div class="compare-label">After</div>
+        <div class="gallery-label">After</div>
       </div>
     </div>
 
-    <div style="margin-top:25px; text-align:center;">
+    <div class="gallery-tint reveal">
+      <img src="Tinted.car.jpeg" alt="Tinted vehicle">
+      <div class="gallery-label">Automotive Window Tint</div>
+    </div>
+
+    <div style="margin-top:30px;text-align:center;">
       <a href="#contact" class="btn btn-outline">Customize Your Vehicle</a>
     </div>
   </div>
@@ -951,7 +975,7 @@ footer {
 <section class="section why-section">
   <div class="container">
     <div class="eyebrow reveal">Why Tint Masters</div>
-    <h2 class="section-heading reveal">Details Matter.</h2>
+    <h2 class="heading reveal">Details Matter.</h2>
 
     <div class="why-grid">
       <div class="why-item reveal">
@@ -985,8 +1009,9 @@ footer {
 <section class="section" id="contact">
   <div class="container">
     <div class="eyebrow reveal">Let's Get Started</div>
-    <h2 class="section-heading reveal">Request A Quote.</h2>
-    <p class="section-description reveal">
+    <h2 class="heading reveal">Request A Quote.</h2>
+
+    <p class="description reveal">
       Share a few details about your vehicle and the service you're interested in.
     </p>
 
@@ -1011,7 +1036,7 @@ footer {
         </p>
       </div>
 
-      <form class="contact-form reveal" id="quoteForm">
+      <form class="contact-form" id="quoteForm">
         <input type="text" id="customerName" placeholder="Your Name" required>
         <input type="tel" id="customerPhone" placeholder="Phone Number" required>
 
@@ -1054,7 +1079,8 @@ const navLinks = document.getElementById('navLinks');
 
 menuToggle.addEventListener('click', () => {
   navLinks.classList.toggle('active');
-  menuToggle.textContent = navLinks.classList.contains('active') ? '×' : '☰';
+  menuToggle.textContent =
+    navLinks.classList.contains('active') ? '×' : '☰';
 });
 
 document.querySelectorAll('.nav-links a').forEach(link => {
@@ -1071,7 +1097,7 @@ const observer = new IntersectionObserver(entries => {
       observer.unobserve(entry.target);
     }
   });
-}, { threshold: 0.12 });
+}, { threshold:0.12 });
 
 document.querySelectorAll('.reveal').forEach(element => {
   observer.observe(element);
@@ -1079,7 +1105,7 @@ document.querySelectorAll('.reveal').forEach(element => {
 
 document.getElementById('year').textContent = new Date().getFullYear();
 
-document.getElementById('quoteForm').addEventListener('submit', function(event) {
+document.getElementById('quoteForm').addEventListener('submit', event => {
   event.preventDefault();
 
   const name = document.getElementById('customerName').value.trim();
@@ -1091,11 +1117,12 @@ document.getElementById('quoteForm').addEventListener('submit', function(event) 
   const businessEmail = '';
 
   if (!businessEmail) {
-    alert('The quote form is designed, but the business email still needs to be added before requests can be sent. Please contact the business directly for now.');
+    alert('The quote form is ready for setup, but the business email has not been added yet. Please contact the business directly for now.');
     return;
   }
 
   const subject = encodeURIComponent('Website Quote Request - ' + service);
+
   const body = encodeURIComponent(
     'Name: ' + name +
     '\nPhone: ' + phone +
@@ -1104,7 +1131,8 @@ document.getElementById('quoteForm').addEventListener('submit', function(event) 
     '\nDetails: ' + details
   );
 
-  window.location.href = 'mailto:' + businessEmail + '?subject=' + subject + '&body=' + body;
+  window.location.href =
+    'mailto:' + businessEmail + '?subject=' + subject + '&body=' + body;
 });
 </script>
 
