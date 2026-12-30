@@ -5,746 +5,746 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>TintMastersOnTheGo | Premium Window Tinting & Customization</title>
-<meta name="description" content="Professional automotive and residential window tinting, vehicle wraps, headliner replacement, starlight installations and headlight restoration in Turlock, California.">
+<title>TintMastersOnTheGo | Professional Tint & Custom Services</title>
+<meta name="description" content="Professional automotive and residential window tinting, vehicle wraps, headliner replacement, and starlight installations in Turlock, California. Contact TintMastersOnTheGo for a quote.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --black:#08090b;
-  --dark:#101216;
-  --panel:#15181e;
-  --silver:#c5c9d0;
-  --white:#f5f6f8;
-  --muted:#969ba5;
-  --line:rgba(255,255,255,.12);
+  --black: #08090b;
+  --dark: #101216;
+  --panel: #171a20;
+  --silver: #c5c9d0;
+  --white: #f7f7f7;
+  --muted: #a0a5ad;
+  --line: rgba(255,255,255,.11);
 }
 
 * {
-  box-sizing:border-box;
-  margin:0;
-  padding:0;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-html { scroll-behavior:smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
-  background:var(--black);
-  color:var(--white);
-  font-family:'DM Sans',sans-serif;
-  overflow-x:hidden;
+  background: var(--black);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.6;
 }
 
 a {
-  color:inherit;
-  text-decoration:none;
+  color: inherit;
+  text-decoration: none;
 }
 
 img {
-  display:block;
-  width:100%;
-}
-
-button,input,select,textarea {
-  font:inherit;
+  display: block;
+  max-width: 100%;
 }
 
 .container {
-  width:min(1160px,90%);
-  margin:auto;
+  width: min(1150px, 90%);
+  margin: auto;
 }
 
-.eyebrow {
-  color:var(--silver);
-  text-transform:uppercase;
-  letter-spacing:3px;
-  font-size:11px;
-  font-weight:700;
+.section {
+  padding: 90px 0;
 }
-
-.section { padding:100px 0; }
 
 .section-heading {
-  max-width:650px;
-  margin-bottom:42px;
+  text-align: center;
+  margin-bottom: 42px;
 }
 
 .section-heading h2 {
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:clamp(40px,6vw,64px);
-  text-transform:uppercase;
-  line-height:.98;
-  margin:14px 0;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  text-transform: uppercase;
+  line-height: 1;
+  letter-spacing: 1px;
 }
 
 .section-heading p {
-  color:var(--muted);
-  line-height:1.8;
-  font-size:14px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+.eyebrow {
+  color: var(--silver);
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font-size: .75rem;
+  font-weight: 700;
+  margin-bottom: 12px;
 }
 
 /* NAVIGATION */
 
 header {
-  position:absolute;
-  top:0;
-  left:0;
-  width:100%;
-  z-index:20;
-  border-bottom:1px solid rgba(255,255,255,.13);
-  background:rgba(8,9,11,.55);
-  backdrop-filter:blur(14px);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  background: rgba(5,6,8,.75);
+  border-bottom: 1px solid var(--line);
+  backdrop-filter: blur(12px);
 }
 
 .nav {
-  min-height:82px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:25px;
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
 }
 
 .brand {
-  display:flex;
-  align-items:center;
-  gap:12px;
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:25px;
-  font-weight:800;
-  letter-spacing:1px;
-  text-transform:uppercase;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: .5px;
 }
 
 .brand img {
-  width:48px;
-  height:48px;
-  object-fit:cover;
-  border-radius:50%;
-  aspect-ratio:1 / 1;
-  overflow:hidden;
-  border:1px solid rgba(255,255,255,.35);
-  flex-shrink:0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid rgba(255,255,255,.3);
 }
 
 .nav-links {
-  display:flex;
-  align-items:center;
-  gap:27px;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  font-size: .85rem;
+  color: #e1e1e1;
 }
 
-.nav-links a {
-  font-size:12px;
-  text-transform:uppercase;
-  letter-spacing:1px;
-  color:#d1d3d8;
-  transition:.25s;
+.nav-links a:hover {
+  color: white;
 }
-
-.nav-links a:hover { color:white; }
 
 .nav-cta {
-  border:1px solid rgba(255,255,255,.5);
-  padding:12px 19px;
-  font-size:11px;
-  letter-spacing:1.5px;
-  text-transform:uppercase;
-}
-
-.menu-toggle {
-  display:none;
-  background:none;
-  border:0;
-  color:white;
-  font-size:27px;
-  cursor:pointer;
+  padding: 11px 19px;
+  border: 1px solid var(--silver);
+  border-radius: 3px;
+  font-weight: 700;
+  color: white;
 }
 
 /* HERO */
 
 .hero {
-  min-height:760px;
-  height:100svh;
-  max-height:950px;
-  position:relative;
-  display:flex;
-  align-items:center;
+  min-height: 760px;
+  display: flex;
+  align-items: center;
+  position: relative;
   background:
-    linear-gradient(90deg,rgba(5,6,8,.94) 0%,rgba(5,6,8,.69) 48%,rgba(5,6,8,.25) 100%),
-    linear-gradient(0deg,rgba(5,6,8,.8),transparent 45%),
+    linear-gradient(90deg, rgba(0,0,0,.88), rgba(0,0,0,.48) 55%, rgba(0,0,0,.25)),
+    linear-gradient(0deg, rgba(0,0,0,.6), transparent 60%),
     url('2.cool.cars.jpeg') center/cover no-repeat;
 }
 
 .hero-content {
-  padding-top:80px;
-  max-width:720px;
+  padding-top: 100px;
+  max-width: 690px;
 }
 
-.hero .eyebrow { margin-bottom:22px; }
+.hero .eyebrow {
+  font-size: .85rem;
+}
 
 .hero h1 {
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:clamp(65px,10vw,115px);
-  line-height:.83;
-  text-transform:uppercase;
-  letter-spacing:-2px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(4rem, 10vw, 7.5rem);
+  text-transform: uppercase;
+  line-height: .88;
+  letter-spacing: 1px;
 }
 
 .hero h1 span {
-  display:block;
-  color:var(--silver);
+  color: var(--silver);
 }
 
 .hero p {
-  color:#c4c6cb;
-  max-width:490px;
-  font-size:15px;
-  line-height:1.9;
-  margin:28px 0 32px;
+  color: #d0d0d0;
+  max-width: 520px;
+  margin: 25px 0 32px;
+  font-size: 1rem;
 }
 
-.actions {
-  display:flex;
-  flex-wrap:wrap;
-  gap:13px;
+.button {
+  display: inline-block;
+  padding: 14px 25px;
+  background: var(--white);
+  color: #090a0c;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: .8rem;
+  letter-spacing: 1px;
+  border: 1px solid white;
+  transition: .25s;
+  cursor: pointer;
 }
 
-.btn {
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  min-height:49px;
-  padding:0 25px;
-  text-transform:uppercase;
-  letter-spacing:1.5px;
-  font-size:11px;
-  font-weight:700;
-  transition:.25s;
-  cursor:pointer;
+.button:hover {
+  background: transparent;
+  color: white;
 }
 
-.btn-light {
-  background:#f0f1f3;
-  color:#090a0c;
+.button-outline {
+  background: transparent;
+  color: white;
+  margin-left: 10px;
 }
 
-.btn-light:hover {
-  background:#c4c8d0;
-  transform:translateY(-3px);
+.button-outline:hover {
+  background: white;
+  color: black;
 }
 
-.btn-outline {
-  border:1px solid rgba(255,255,255,.55);
-  color:white;
+/* INTRO */
+
+.intro {
+  background: #101216;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 30px 0;
 }
 
-.btn-outline:hover {
-  background:white;
-  color:#08090b;
+.intro-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  text-align: center;
+  gap: 20px;
 }
 
-/* SERVICE STRIP */
-
-.service-strip {
-  background:#111318;
-  border-top:1px solid var(--line);
-  border-bottom:1px solid var(--line);
+.intro-item strong {
+  display: block;
+  font-family: 'Barlow Condensed', sans-serif;
+  text-transform: uppercase;
+  font-size: 1.25rem;
+  letter-spacing: 1px;
 }
 
-.strip-inner {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-}
-
-.strip-item {
-  padding:25px 15px;
-  text-align:center;
-  border-right:1px solid var(--line);
-  font-family:'Barlow Condensed',sans-serif;
-  text-transform:uppercase;
-  font-size:19px;
-  letter-spacing:1px;
-}
-
-.strip-item:last-child { border-right:0; }
-
-/* ABOUT */
-
-.about-grid {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:65px;
-  align-items:center;
-}
-
-.about-image {
-  position:relative;
-  min-height:480px;
-  overflow:hidden;
-}
-
-.about-image img {
-  height:480px;
-  object-fit:cover;
-}
-
-.about-copy h2 {
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:clamp(42px,6vw,65px);
-  line-height:.95;
-  text-transform:uppercase;
-  margin:15px 0 22px;
-}
-
-.about-copy p {
-  color:var(--muted);
-  font-size:14px;
-  line-height:1.9;
-  margin-bottom:17px;
-}
-
-.about-tag {
-  display:inline-block;
-  border:1px solid var(--line);
-  padding:12px 17px;
-  color:#e4e6eb;
-  font-size:12px;
-  margin-top:8px;
+.intro-item span {
+  color: var(--muted);
+  font-size: .8rem;
 }
 
 /* SERVICES */
 
-.services { background:#101216; }
-
 .services-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:17px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
 }
 
 .service-card {
-  background:#171a20;
-  border:1px solid var(--line);
-  padding:29px 25px;
-  min-height:220px;
-  transition:.3s;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 28px;
+  min-height: 190px;
+  transition: .3s;
 }
 
 .service-card:hover {
-  border-color:rgba(255,255,255,.5);
-  transform:translateY(-5px);
+  transform: translateY(-5px);
+  border-color: #858b95;
 }
 
 .service-number {
-  font-family:'Barlow Condensed',sans-serif;
-  color:#858b96;
-  font-size:15px;
-  letter-spacing:2px;
+  color: #888f99;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 2px;
 }
 
 .service-card h3 {
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:29px;
-  text-transform:uppercase;
-  margin:25px 0 10px;
+  font-family: 'Barlow Condensed', sans-serif;
+  text-transform: uppercase;
+  font-size: 1.7rem;
+  margin: 12px 0 7px;
 }
 
 .service-card p {
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.8;
+  color: var(--muted);
+  font-size: .88rem;
 }
 
-/* FILM */
+/* FILM FEATURE */
 
-.film-section { padding:70px 0; }
-
-.film-box {
-  border:1px solid var(--line);
-  background:linear-gradient(110deg,#1a1d23,#0e1014);
-  padding:42px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:30px;
+.film-feature {
+  background: linear-gradient(120deg,#1a1d23,#0c0e12);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
 }
 
-.film-box h2 {
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:clamp(30px,5vw,47px);
-  text-transform:uppercase;
+.film-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
 }
 
-.film-box p {
-  color:var(--muted);
-  font-size:13px;
-  margin-top:10px;
-  line-height:1.7;
+.film-content img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+}
+
+.film-content h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(2.7rem,6vw,4.2rem);
+  text-transform: uppercase;
+  line-height: .95;
+  margin-bottom: 20px;
+}
+
+.film-content p {
+  color: var(--muted);
+  margin-bottom: 15px;
 }
 
 /* GALLERY */
 
 .gallery-grid {
-  display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:17px;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 15px;
 }
 
 .gallery-card {
-  position:relative;
-  overflow:hidden;
-  background:#15171b;
-  border:1px solid var(--line);
+  position: relative;
+  overflow: hidden;
+  background: var(--panel);
+  border: 1px solid var(--line);
 }
 
 .gallery-card img {
-  width:100%;
-  height:260px;
-  object-fit:cover;
-  transition:transform .6s;
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  transition: transform .5s;
 }
 
-.gallery-card:hover img { transform:scale(1.06); }
-
-.gallery-label {
-  position:absolute;
-  bottom:0;
-  left:0;
-  width:100%;
-  padding:36px 15px 17px;
-  background:linear-gradient(transparent,rgba(0,0,0,.9));
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:20px;
-  text-transform:uppercase;
-  letter-spacing:1px;
+.gallery-card:hover img {
+  transform: scale(1.06);
 }
 
-/* WRAPS */
-
-.wrap-grid {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:18px;
+.gallery-caption {
+  padding: 13px;
+  font-size: .8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .6px;
 }
 
-.wrap-card {
-  background:#15171b;
-  border:1px solid var(--line);
-  overflow:hidden;
+/* WRAPS AND HEADLINERS */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
 }
 
-.wrap-card img {
-  height:350px;
-  object-fit:cover;
+.project-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  overflow: hidden;
 }
 
-.wrap-caption {
-  padding:18px 21px;
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:22px;
-  text-transform:uppercase;
+.project-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
 }
 
-.headliner-grid {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:18px;
+.project-card h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  text-transform: uppercase;
+  font-size: 1.7rem;
+  padding: 16px 18px 0;
 }
 
-/* QUOTE REQUEST */
-
-.contact-section { background:#101216; }
-
-.contact-layout {
-  display:grid;
-  grid-template-columns:.8fr 1.2fr;
-  gap:55px;
-  align-items:start;
+.project-card p {
+  color: var(--muted);
+  padding: 0 18px 18px;
+  font-size: .85rem;
 }
 
-.contact-copy h2 {
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:clamp(45px,6vw,68px);
-  text-transform:uppercase;
-  line-height:.9;
-  margin:15px 0 22px;
+/* REQUEST */
+
+.request-section {
+  background: #101216;
+  border-top: 1px solid var(--line);
 }
 
-.contact-copy p {
-  color:var(--muted);
-  font-size:14px;
-  line-height:1.9;
-  margin-bottom:22px;
+.request-layout {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 40px;
+  align-items: start;
 }
 
-.contact-email {
-  display:inline-block;
-  border-bottom:1px solid #aeb3bd;
-  padding-bottom:6px;
-  font-size:13px;
+.request-copy h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(3rem,6vw,4.8rem);
+  text-transform: uppercase;
+  line-height: .95;
+  margin-bottom: 20px;
 }
 
-.contact-form {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:15px;
-  background:#171a20;
-  border:1px solid var(--line);
-  padding:27px;
+.request-copy p {
+  color: var(--muted);
+  margin-bottom: 20px;
 }
 
-.form-field {
-  display:flex;
-  flex-direction:column;
-  gap:8px;
+.request-form {
+  background: #191c22;
+  padding: 28px;
+  border: 1px solid var(--line);
 }
 
-.form-field.full { grid-column:1/-1; }
-
-.form-field label {
-  font-size:10px;
-  text-transform:uppercase;
-  letter-spacing:1.5px;
-  color:#c7cbd2;
-}
-
-.form-field input,
-.form-field select,
-.form-field textarea {
-  width:100%;
-  background:#0d0f13;
-  border:1px solid rgba(255,255,255,.15);
-  color:white;
-  padding:14px;
-  outline:none;
-  border-radius:0;
-  font-size:13px;
-}
-
-.form-field input:focus,
-.form-field select:focus,
-.form-field textarea:focus {
-  border-color:#cbd0d9;
-}
-
-.form-field select option { background:#101216; }
-
-.form-field textarea {
-  min-height:115px;
-  resize:vertical;
+.request-form h3 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  margin-bottom: 18px;
 }
 
 .category-grid {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:12px;
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 12px;
+  margin-bottom: 24px;
 }
 
 .category-option {
-  position:relative;
-  cursor:pointer;
+  position: relative;
+  cursor: pointer;
 }
 
 .category-option input {
-  position:absolute;
-  opacity:0;
-  pointer-events:none;
-}
-
-.category-option img {
-  height:115px;
-  object-fit:cover;
-  opacity:.7;
-  transition:.2s;
+  position: absolute;
+  opacity: 0;
 }
 
 .category-option span {
-  display:block;
-  background:#0d0f13;
-  border:1px solid var(--line);
-  border-top:0;
-  text-align:center;
-  padding:11px 5px;
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:17px;
-  text-transform:uppercase;
+  display: block;
+  border: 1px solid var(--line);
+  background: #101216;
+  transition: .2s;
 }
 
-.category-option input:checked + img {
-  opacity:1;
-  outline:2px solid white;
-  outline-offset:-2px;
+.category-option img {
+  width: 100%;
+  height: 105px;
+  object-fit: cover;
 }
 
-.category-option input:checked ~ span {
-  background:#e7e9ed;
-  color:#08090b;
+.category-option strong {
+  display: block;
+  text-align: center;
+  padding: 9px;
+  font-size: .8rem;
 }
 
-.submit-btn {
-  grid-column:1/-1;
-  border:0;
-  width:100%;
+.category-option input:checked + span {
+  border: 2px solid white;
+  background: #30343d;
+}
+
+.form-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field.full {
+  grid-column: 1/-1;
+}
+
+.field label {
+  font-size: .75rem;
+  color: #c7cbd1;
+  font-weight: 700;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  background: #0d0f13;
+  border: 1px solid #363b44;
+  color: white;
+  padding: 12px;
+  font: inherit;
+  font-size: .85rem;
+  border-radius: 0;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: 1px solid #c5c9d0;
+}
+
+.field textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.request-form .button {
+  width: 100%;
+  margin-top: 20px;
 }
 
 .form-note {
-  grid-column:1/-1;
-  color:#8f949e;
-  font-size:11px;
-  line-height:1.7;
+  color: var(--muted);
+  font-size: .72rem;
+  margin-top: 12px;
 }
 
 /* FOOTER */
 
 footer {
-  background:#08090b;
-  border-top:1px solid var(--line);
-  padding:38px 0;
+  background: #070809;
+  border-top: 1px solid var(--line);
+  padding: 35px 0 25px;
 }
 
-.footer-inner {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:20px;
-  flex-wrap:wrap;
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 25px;
 }
 
 .footer-brand {
-  font-family:'Barlow Condensed',sans-serif;
-  font-size:24px;
-  text-transform:uppercase;
-  font-weight:800;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
 }
 
-.footer-inner p {
-  color:#858b95;
-  font-size:11px;
-  line-height:1.8;
+.footer-main p {
+  color: var(--muted);
+  font-size: .8rem;
 }
 
-/* RESPONSIVE */
-
-@media(max-width:1000px) {
-  .gallery-grid { grid-template-columns:repeat(3,1fr); }
+.footer-bottom {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  text-align: center;
+  color: #777e88;
+  font-size: .75rem;
 }
+
+/* INSTAGRAM - VERY BOTTOM */
+
+.instagram-bottom {
+  margin-top: 27px;
+  padding-top: 23px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+
+.instagram-bottom p {
+  color: #858b94;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: .68rem;
+  margin-bottom: 9px;
+}
+
+.instagram-bottom a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #f5f5f5;
+  font-weight: 700;
+  font-size: .95rem;
+  transition: .25s;
+}
+
+.instagram-bottom a:hover {
+  color: #b9c0ca;
+}
+
+.instagram-icon {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+}
+
+/* MOBILE */
 
 @media(max-width:850px) {
-  .nav-links { gap:15px; }
-  .nav-links a { font-size:10px; }
-
-  .about-grid,
-  .contact-layout {
-    grid-template-columns:1fr;
-  }
-
-  .services-grid { grid-template-columns:repeat(2,1fr); }
-  .gallery-grid { grid-template-columns:repeat(2,1fr); }
-}
-
-@media(max-width:650px) {
-  .section { padding:75px 0; }
-
-  .nav { min-height:72px; }
-
-  .brand { font-size:21px; }
-
-  .brand img {
-    width:40px;
-    height:40px;
-    object-fit:cover;
-    border-radius:50%;
-    aspect-ratio:1 / 1;
-  }
-
-  .menu-toggle { display:block; }
-  .nav-cta { display:none; }
-
   .nav-links {
-    display:none;
-    position:absolute;
-    top:72px;
-    left:0;
-    width:100%;
-    padding:23px 5%;
-    background:#101216;
-    border-bottom:1px solid var(--line);
-    flex-direction:column;
-    align-items:flex-start;
+    gap: 14px;
+    font-size: .75rem;
   }
 
-  .nav-links.open { display:flex; }
-  .nav-links a { font-size:13px; padding:8px 0; }
-
-  .hero {
-    min-height:700px;
-    height:90svh;
-    background-position:58% center;
-  }
-
-  .hero h1 { font-size:75px; }
-  .hero p { font-size:13px; }
-
-  .strip-inner { grid-template-columns:repeat(2,1fr); }
-
-  .strip-item {
-    border-bottom:1px solid var(--line);
-    font-size:17px;
-  }
-
-  .about-image,
-  .about-image img {
-    min-height:340px;
-    height:340px;
-  }
-
-  .services-grid { grid-template-columns:1fr; }
-  .service-card { min-height:185px; }
-
-  .film-box {
-    padding:27px;
-    flex-direction:column;
-    align-items:flex-start;
+  .services-grid {
+    grid-template-columns: repeat(2,1fr);
   }
 
   .gallery-grid {
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:10px;
+    grid-template-columns: repeat(2,1fr);
   }
 
-  .gallery-card img { height:210px; }
+  .request-layout {
+    grid-template-columns: 1fr;
+  }
+}
 
-  .gallery-label {
-    font-size:17px;
-    padding:30px 10px 12px;
+@media(max-width:600px) {
+  .section {
+    padding: 65px 0;
   }
 
-  .wrap-grid,
-  .headliner-grid {
-    grid-template-columns:1fr;
+  .nav {
+    min-height: 72px;
   }
 
-  .wrap-card img { height:270px; }
-
-  .contact-form {
-    grid-template-columns:1fr;
-    padding:19px;
+  .brand {
+    font-size: 1.15rem;
+    gap: 8px;
   }
 
-  .form-field.full,
-  .submit-btn,
-  .form-note {
-    grid-column:1;
+  .brand img {
+    width: 40px;
+    height: 40px;
   }
 
-  .category-grid { grid-template-columns:1fr 1fr; }
-  .category-option img { height:95px; }
+  .nav-links {
+    gap: 10px;
+  }
 
-  .footer-inner {
-    flex-direction:column;
-    align-items:flex-start;
+  .nav-links a:not(.nav-cta) {
+    display: none;
+  }
+
+  .nav-cta {
+    padding: 9px 12px;
+    font-size: .7rem;
+  }
+
+  .hero {
+    min-height: 680px;
+    background-position: 58% center;
+  }
+
+  .hero-content {
+    padding-top: 85px;
+  }
+
+  .hero h1 {
+    font-size: 4.5rem;
+  }
+
+  .hero p {
+    font-size: .9rem;
+  }
+
+  .button {
+    padding: 13px 17px;
+    font-size: .72rem;
+  }
+
+  .intro-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .service-card {
+    padding: 19px 15px;
+    min-height: 175px;
+  }
+
+  .service-card h3 {
+    font-size: 1.4rem;
+  }
+
+  .service-card p {
+    font-size: .78rem;
+  }
+
+  .film-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .film-content img {
+    height: 280px;
+  }
+
+  .gallery-grid {
+    gap: 10px;
+  }
+
+  .gallery-caption {
+    padding: 10px 8px;
+    font-size: .68rem;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card img {
+    height: 250px;
+  }
+
+  .request-form {
+    padding: 18px;
+  }
+
+  .category-option img {
+    height: 90px;
+  }
+
+  .form-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .field.full {
+    grid-column: auto;
+  }
+
+  .footer-main {
+    flex-direction: column;
+    text-align: center;
   }
 }
 </style>
@@ -754,336 +754,351 @@ footer {
 
 <header>
   <div class="container nav">
-    <a class="brand" href="#home">
+    <a href="#home" class="brand">
       <img src="logo.jpeg" alt="TintMastersOnTheGo logo">
-      TintMastersOnTheGo
+      <span>TintMastersOnTheGo</span>
     </a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
-
-    <nav class="nav-links" id="navLinks">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
+    <nav class="nav-links">
       <a href="#services">Services</a>
       <a href="#gallery">Gallery</a>
-      <a href="#contact">Request a Quote</a>
+      <a href="#request" class="nav-cta">Request a Quote</a>
     </nav>
-
-    <a class="nav-cta" href="#contact">Get a Quote</a>
   </div>
 </header>
 
 <main>
 
+<!-- HERO -->
+
 <section class="hero" id="home">
   <div class="container">
     <div class="hero-content">
       <div class="eyebrow">Turlock, California & Surrounding Areas</div>
-      <h1>Driven <span>By Detail.</span></h1>
+      <h1>Driven By <span>Detail.</span></h1>
       <p>
-        Premium automotive and residential window tinting, custom wraps,
-        headliner upgrades and more. Quality work with attention to every detail.
+        Professional window tinting, custom vehicle styling,
+        and interior upgrades. Quality work with attention
+        to every detail.
       </p>
-      <div class="actions">
-        <a class="btn btn-light" href="#contact">Request a Quote</a>
-        <a class="btn btn-outline" href="#gallery">View Our Work</a>
-      </div>
+      <a href="#request" class="button">Request a Quote</a>
+      <a href="#services" class="button button-outline">Explore Services</a>
     </div>
   </div>
 </section>
 
-<div class="service-strip">
-  <div class="container strip-inner">
-    <div class="strip-item">Automotive Tint</div>
-    <div class="strip-item">Residential Tint</div>
-    <div class="strip-item">Vehicle Wraps</div>
-    <div class="strip-item">Custom Interiors</div>
-  </div>
-</div>
+<!-- INTRO -->
 
-<section class="section" id="about">
-  <div class="container about-grid">
-    <div class="about-image">
-      <img src="Tinted.car.jpeg" alt="Vehicle with professional window tint">
+<section class="intro">
+  <div class="container intro-grid">
+    <div class="intro-item">
+      <strong>Automotive</strong>
+      <span>Professional vehicle services</span>
     </div>
-
-    <div class="about-copy">
-      <div class="eyebrow">The Difference Is in the Details</div>
-      <h2>More Than Just A Tint Job.</h2>
-      <p>
-        At TintMastersOnTheGo, every project is about bringing a cleaner,
-        more refined look to your vehicle or property. From window tinting
-        to custom upgrades, the focus is on quality and attention to detail.
-      </p>
-      <p>
-        Serving Turlock, California and surrounding areas with automotive
-        and residential services.
-      </p>
-      <div class="about-tag">Professional Work. Custom Results.</div>
+    <div class="intro-item">
+      <strong>Residential</strong>
+      <span>Home window tinting</span>
+    </div>
+    <div class="intro-item">
+      <strong>Custom Work</strong>
+      <span>Details that stand out</span>
     </div>
   </div>
 </section>
 
-<section class="section services" id="services">
+<!-- SERVICES -->
+
+<section class="section" id="services">
   <div class="container">
     <div class="section-heading">
-      <div class="eyebrow">What We Do</div>
+      <div class="eyebrow">What We Offer</div>
       <h2>Our Services</h2>
-      <p>
-        From everyday upgrades to custom transformations, explore the
-        services available through TintMastersOnTheGo.
-      </p>
+      <p>Custom solutions for your vehicle and home.</p>
     </div>
 
     <div class="services-grid">
+
       <article class="service-card">
         <div class="service-number">01 / AUTOMOTIVE</div>
-        <h3>Automotive Window Tint</h3>
-        <p>Give your vehicle a refined appearance with professional window tinting.</p>
+        <h3>Window Tinting</h3>
+        <p>Professional automotive window tinting for a clean, finished look.</p>
       </article>
 
       <article class="service-card">
         <div class="service-number">02 / RESIDENTIAL</div>
-        <h3>House Window Tint</h3>
-        <p>Residential window tinting for homeowners looking to upgrade their windows.</p>
+        <h3>House Window Tinting</h3>
+        <p>Residential window tinting to upgrade the look and comfort of your space.</p>
       </article>
 
       <article class="service-card">
         <div class="service-number">03 / CUSTOM</div>
         <h3>Vehicle Wraps</h3>
-        <p>Custom vehicle wrap work to give your ride a completely different look.</p>
+        <p>Custom vehicle wrap services that give your ride a different appearance.</p>
       </article>
 
       <article class="service-card">
         <div class="service-number">04 / RESTORATION</div>
         <h3>Headlight Restoration</h3>
-        <p>Refresh the appearance of your headlights with restoration services.</p>
+        <p>Refresh the appearance of cloudy or worn headlights.</p>
       </article>
 
       <article class="service-card">
         <div class="service-number">05 / INTERIOR</div>
         <h3>Headliner Replacement</h3>
-        <p>Upgrade your vehicle interior with headliner replacement.</p>
+        <p>Interior headliner replacement for a cleaner cabin.</p>
       </article>
 
       <article class="service-card">
         <div class="service-number">06 / CUSTOM INTERIOR</div>
         <h3>Starlight Headliners</h3>
-        <p>Add a custom starry-sky effect to your vehicle's interior.</p>
+        <p>Custom starlight headliner installations for a unique interior look.</p>
       </article>
+
     </div>
   </div>
 </section>
 
-<section class="film-section">
-  <div class="container">
-    <div class="film-box">
-      <div>
-        <div class="eyebrow">Window Film</div>
-        <h2>Carbon Ceramic C2 Apex</h2>
-        <p>Ask about available tint options and the best fit for your project.</p>
-      </div>
-      <a href="#contact" class="btn btn-outline">Ask for Details</a>
+<!-- FILM FEATURE -->
+
+<section class="section film-feature">
+  <div class="container film-content">
+    <img src="Tinted.car.jpeg" alt="Professionally tinted vehicle">
+
+    <div>
+      <div class="eyebrow">Window Tinting</div>
+      <h2>Upgrade Your View.</h2>
+      <p>
+        A clean tint installation can completely change
+        the appearance of a vehicle while giving it a
+        more finished, customized look.
+      </p>
+      <p>
+        One of the available film options is Carbon Ceramic C2 Apex.
+        Contact us to discuss the right option for your project.
+      </p>
+      <a href="#request" class="button">Get a Quote</a>
     </div>
   </div>
 </section>
+
+<!-- GALLERY -->
 
 <section class="section" id="gallery">
   <div class="container">
     <div class="section-heading">
-      <div class="eyebrow">Recent Projects</div>
-      <h2>Our Work</h2>
-      <p>
-        A look at some of the vehicles and custom projects completed.
-      </p>
+      <div class="eyebrow">Recent Work</div>
+      <h2>Our Gallery</h2>
+      <p>A look at some of the work and finishes.</p>
     </div>
 
     <div class="gallery-grid">
 
       <div class="gallery-card">
-        <img src="Before.tint.jpeg" alt="Vehicle before window tint">
-        <div class="gallery-label">Before Tint</div>
+        <img src="Before.tint.jpeg" alt="Vehicle before window tinting">
+        <div class="gallery-caption">Before Tint</div>
       </div>
 
       <div class="gallery-card">
-        <img src="After.tint.jpeg" alt="Vehicle after window tint">
-        <div class="gallery-label">After Tint</div>
+        <img src="After.tint.jpeg" alt="Vehicle after window tinting">
+        <div class="gallery-caption">After Tint</div>
       </div>
 
       <div class="gallery-card">
         <img src="C8.before.tint.jpeg" alt="C8 before tint">
-        <div class="gallery-label">Before Tint</div>
+        <div class="gallery-caption">Before Tint</div>
       </div>
 
       <div class="gallery-card">
         <img src="C8.after.tint.jpeg" alt="C8 after tint">
-        <div class="gallery-label">After Tint</div>
+        <div class="gallery-caption">After Tint</div>
       </div>
 
       <div class="gallery-card">
-        <img src="BMW.tint.jpeg" alt="BMW with window tint">
-        <div class="gallery-label">Professional Tint Work</div>
+        <img src="BMW.tint.jpeg" alt="BMW window tint">
+        <div class="gallery-caption">Professional Tint Work</div>
       </div>
 
       <div class="gallery-card">
-        <img src="Cool.civic.tint.jpeg" alt="Vehicle with completed window tint">
-        <div class="gallery-label">Clean Tint Finish</div>
+        <img src="Cool.civic.tint.jpeg" alt="Honda Civic window tint">
+        <div class="gallery-caption">Clean Tint Finish</div>
       </div>
 
       <div class="gallery-card">
-        <img src="Purple.hellcat.tint.jpeg" alt="Purple vehicle with window tint">
-        <div class="gallery-label">Premium Window Tint</div>
+        <img src="Purple.hellcat.tint.jpeg" alt="Purple Hellcat window tint">
+        <div class="gallery-caption">Premium Window Tint</div>
       </div>
 
       <div class="gallery-card">
-        <img src="Truck.tint.jpeg" alt="Truck with professional window tint">
-        <div class="gallery-label">Truck Tint</div>
+        <img src="Truck.tint.jpeg" alt="Tinted truck with sunlight reflection">
+        <div class="gallery-caption">Sunlight Reflection</div>
       </div>
 
     </div>
   </div>
 </section>
 
-<section class="section services">
+<!-- WRAPS -->
+
+<section class="section" id="wraps">
   <div class="container">
     <div class="section-heading">
-      <div class="eyebrow">Custom Transformations</div>
+      <div class="eyebrow">Custom Appearance</div>
       <h2>Vehicle Wraps</h2>
-      <p>Explore before-and-after examples of custom wrap work.</p>
+      <p>Transform the look of your vehicle with custom wrap work.</p>
     </div>
 
-    <div class="wrap-grid">
-      <div class="wrap-card">
+    <div class="project-grid">
+      <article class="project-card">
         <img src="IMG_5837.jpeg" alt="Vehicle before wrap">
-        <div class="wrap-caption">Before</div>
-      </div>
+        <h3>Before Wrap</h3>
+        <p>The original look before the transformation.</p>
+      </article>
 
-      <div class="wrap-card">
+      <article class="project-card">
         <img src="After.wrap.jpeg" alt="Vehicle after wrap">
-        <div class="wrap-caption">After</div>
-      </div>
+        <h3>After Wrap</h3>
+        <p>A refreshed custom appearance.</p>
+      </article>
     </div>
   </div>
 </section>
+
+<!-- HEADLINERS -->
 
 <section class="section">
   <div class="container">
     <div class="section-heading">
-      <div class="eyebrow">Interior Upgrades</div>
+      <div class="eyebrow">Interior Customization</div>
       <h2>Headliner Work</h2>
-      <p>Interior headliner replacement and custom starlight headliner installations.</p>
+      <p>Interior upgrades that make your vehicle stand out.</p>
     </div>
 
-    <div class="headliner-grid">
-      <div class="wrap-card">
+    <div class="project-grid">
+      <article class="project-card">
         <img src="Headliner.before.jpeg" alt="Headliner before replacement">
-        <div class="wrap-caption">Before</div>
-      </div>
+        <h3>Before</h3>
+        <p>Original interior headliner.</p>
+      </article>
 
-      <div class="wrap-card">
-        <img src="Headliner.after.jpeg" alt="Headliner after replacement">
-        <div class="wrap-caption">After</div>
-      </div>
+      <article class="project-card">
+        <img src="Headliner.after.jpeg" alt="Completed headliner">
+        <h3>After</h3>
+        <p>Updated custom interior finish.</p>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="section contact-section" id="contact">
-  <div class="container contact-layout">
+<!-- REQUEST A QUOTE -->
 
-    <div class="contact-copy">
-      <div class="eyebrow">Start Your Project</div>
-      <h2>Let's Get Your Quote Started.</h2>
+<section class="section request-section" id="request">
+  <div class="container request-layout">
+
+    <div class="request-copy">
+      <div class="eyebrow">Let's Get Started</div>
+      <h2>Your Project Starts Here.</h2>
       <p>
-        Tell us a little about what you're looking for. Select your vehicle
-        or property type, choose a service, and send over your request.
-        Every project is quoted individually.
+        Every project is different. Tell us what you're
+        looking for and we'll get back to you with a quote.
       </p>
-      <p>No displayed package pricing. Contact us for a quote.</p>
-      <a class="contact-email" href="mailto:TintMastersOnTheGo@gmail.com">
-        TintMastersOnTheGo@gmail.com
-      </a>
+      <p>
+        From automotive tinting to residential windows,
+        wraps, and custom interior work, send us the details
+        and let's discuss your project.
+      </p>
     </div>
 
-    <form class="contact-form" id="quoteForm">
+    <form class="request-form" id="quoteForm">
 
-      <div class="form-field full">
-        <label>Select Your Project Type</label>
-        <div class="category-grid">
+      <h3>Request Your Quote</h3>
 
-          <label class="category-option">
-            <input type="radio" name="category" value="Coupe / Sedan" required>
+      <p style="font-size:.8rem;color:#a0a5ad;margin-bottom:12px;">
+        First, select what you're looking to work on.
+      </p>
+
+      <div class="category-grid">
+
+        <label class="category-option">
+          <input type="radio" name="category" value="Coupe / Sedan" required>
+          <span>
             <img src="Coupe.jpeg" alt="Coupe or sedan">
-            <span>Coupe / Sedan</span>
-          </label>
+            <strong>Coupe / Sedan</strong>
+          </span>
+        </label>
 
-          <label class="category-option">
-            <input type="radio" name="category" value="SUV" required>
+        <label class="category-option">
+          <input type="radio" name="category" value="SUV">
+          <span>
             <img src="SUV.jpeg" alt="SUV">
-            <span>SUV</span>
-          </label>
+            <strong>SUV</strong>
+          </span>
+        </label>
 
-          <label class="category-option">
-            <input type="radio" name="category" value="Truck" required>
+        <label class="category-option">
+          <input type="radio" name="category" value="Truck">
+          <span>
             <img src="Truck.jpeg" alt="Truck">
-            <span>Truck</span>
-          </label>
+            <strong>Truck</strong>
+          </span>
+        </label>
 
-          <label class="category-option">
-            <input type="radio" name="category" value="House / Residential" required>
-            <img src="House.jpeg" alt="House">
-            <span>House / Residential</span>
-          </label>
+        <label class="category-option">
+          <input type="radio" name="category" value="House / Residential">
+          <span>
+            <img src="House.jpeg" alt="Residential house">
+            <strong>House / Residential</strong>
+          </span>
+        </label>
 
+      </div>
+
+      <div class="form-fields">
+
+        <div class="field">
+          <label for="name">Your Name</label>
+          <input id="name" name="name" type="text" placeholder="Full name" required>
         </div>
+
+        <div class="field">
+          <label for="phone">Phone Number</label>
+          <input id="phone" name="phone" type="tel" placeholder="Your phone number" required>
+        </div>
+
+        <div class="field full">
+          <label for="service">Service Interested In</label>
+          <select id="service" name="service" required>
+            <option value="">Select a service</option>
+            <option>Automotive Window Tinting</option>
+            <option>Residential Window Tinting</option>
+            <option>Vehicle Wraps</option>
+            <option>Headlight Restoration</option>
+            <option>Headliner Replacement</option>
+            <option>Starlight Headliner Installation</option>
+            <option>Other / Not Sure</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="details">Vehicle / Property Details</label>
+          <input id="details" name="details" type="text" placeholder="Year, make, model or property">
+        </div>
+
+        <div class="field">
+          <label for="city">City</label>
+          <input id="city" name="city" type="text" placeholder="Your city">
+        </div>
+
+        <div class="field full">
+          <label for="notes">Tell Us About Your Project</label>
+          <textarea id="notes" name="notes" placeholder="Describe what you're looking for..."></textarea>
+        </div>
+
       </div>
 
-      <div class="form-field">
-        <label for="name">Your Name</label>
-        <input id="name" name="name" type="text" placeholder="Full name" required>
-      </div>
-
-      <div class="form-field">
-        <label for="phone">Phone Number</label>
-        <input id="phone" name="phone" type="tel" placeholder="Your phone number" required>
-      </div>
-
-      <div class="form-field">
-        <label for="service">Service Requested</label>
-        <select id="service" name="service" required>
-          <option value="">Choose a service</option>
-          <option>Automotive Window Tint</option>
-          <option>Residential Window Tint</option>
-          <option>Vehicle Wrap</option>
-          <option>Headlight Restoration</option>
-          <option>Headliner Replacement</option>
-          <option>Starlight Headliner</option>
-          <option>Other / Not Sure</option>
-        </select>
-      </div>
-
-      <div class="form-field">
-        <label for="vehicle" id="vehicleLabel">Vehicle / Property Details</label>
-        <input id="vehicle" name="vehicle" type="text" placeholder="Year, make and model">
-      </div>
-
-      <div class="form-field full">
-        <label for="location">Your City</label>
-        <input id="location" name="location" type="text" placeholder="City / area">
-      </div>
-
-      <div class="form-field full">
-        <label for="details">Tell Us About Your Project</label>
-        <textarea id="details" name="details" placeholder="Describe what you're looking to get done..."></textarea>
-      </div>
-
-      <button class="btn btn-light submit-btn" type="submit">
-        Send Quote Request
-      </button>
+      <button type="submit" class="button">Send Quote Request</button>
 
       <p class="form-note">
-        Your email app will open with your quote request filled in.
-        Review the message and press Send to submit it.
+        No online pricing. Every project is individually quoted.
       </p>
 
     </form>
@@ -1092,75 +1107,86 @@ footer {
 
 </main>
 
+<!-- FOOTER -->
+
 <footer>
-  <div class="container footer-inner">
-    <div>
-      <div class="footer-brand">TintMastersOnTheGo</div>
-      <p>Professional Tinting & Customization</p>
+  <div class="container">
+
+    <div class="footer-main">
+      <div>
+        <div class="footer-brand">TintMastersOnTheGo</div>
+        <p>Professional tinting and custom vehicle services.</p>
+      </div>
+
+      <div>
+        <p>Turlock, California & Surrounding Areas</p>
+        <p>Contact us for a project quote.</p>
+      </div>
     </div>
-    <p>Serving Turlock, California and surrounding areas.<br>© 2026 TintMastersOnTheGo. All rights reserved.</p>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> TintMastersOnTheGo. All rights reserved.</p>
+      <p style="margin-top:5px;">Driven By Detail.</p>
+    </div>
+
+    <div class="instagram-bottom">
+      <p>Follow Our Work</p>
+      <a
+        href="https://www.instagram.com/tintmastersonthego?avpt=MTUzdm1jd2pkYnhnaw=="
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Follow TintMastersOnTheGo on Instagram"
+      >
+        <svg class="instagram-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+          <circle cx="12" cy="12" r="4"></circle>
+          <circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"></circle>
+        </svg>
+        @tintmastersonthego
+      </a>
+    </div>
+
   </div>
 </footer>
 
 <script>
-const menuToggle = document.getElementById('menuToggle');
-const navLinks = document.getElementById('navLinks');
-
-menuToggle.addEventListener('click', () => {
-  navLinks.classList.toggle('open');
-  menuToggle.textContent = navLinks.classList.contains('open') ? '×' : '☰';
-});
-
-document.querySelectorAll('.nav-links a').forEach(link => {
-  link.addEventListener('click', () => {
-    navLinks.classList.remove('open');
-    menuToggle.textContent = '☰';
-  });
-});
-
-const categoryInputs = document.querySelectorAll('input[name="category"]');
-const vehicleLabel = document.getElementById('vehicleLabel');
-const vehicleInput = document.getElementById('vehicle');
-
-categoryInputs.forEach(input => {
-  input.addEventListener('change', () => {
-    if (input.value === 'House / Residential') {
-      vehicleLabel.textContent = 'Property Details';
-      vehicleInput.placeholder = 'Property type / number of windows';
-    } else {
-      vehicleLabel.textContent = 'Vehicle Details';
-      vehicleInput.placeholder = 'Year, make and model';
-    }
-  });
-});
+document.getElementById('year').textContent = new Date().getFullYear();
 
 document.getElementById('quoteForm').addEventListener('submit', function(event) {
   event.preventDefault();
 
-  const form = new FormData(this);
-  const category = form.get('category');
-  const name = form.get('name');
-  const phone = form.get('phone');
-  const service = form.get('service');
-  const vehicle = form.get('vehicle') || 'Not provided';
-  const location = form.get('location') || 'Not provided';
-  const details = form.get('details') || 'No additional details';
+  const form = event.target;
+  const selectedCategory = form.querySelector('input[name="category"]:checked');
 
-  const subject = encodeURIComponent('New Quote Request - TintMastersOnTheGo');
+  if (!selectedCategory) {
+    alert('Please select a vehicle or property category.');
+    return;
+  }
 
-  const body = encodeURIComponent(
-`NEW QUOTE REQUEST
+  const name = form.name.value.trim();
+  const phone = form.phone.value.trim();
+  const service = form.service.value;
+  const details = form.details.value.trim();
+  const city = form.city.value.trim();
+  const notes = form.notes.value.trim();
 
-Project Type: ${category}
-Name: ${name}
-Phone: ${phone}
-Service Requested: ${service}
-Vehicle / Property: ${vehicle}
-City: ${location}
+  const subject = encodeURIComponent('Website Quote Request - ' + service);
 
-Project Details:
-${details}`
-  );
+  const message = [
+    'New Quote Request - TintMastersOnTheGo',
+    '',
+    'Name: ' + name,
+    'Phone: ' + phone,
+    'Project Category: ' + selectedCategory.value,
+    'Service: ' + service,
+    'Vehicle / Property: ' + (details || 'Not provided'),
+    'City: ' + (city || 'Not provided'),
+    '',
+    'Project Details:',
+    notes || 'No additional details provided.'
+  ].join('\n');
+
+  const body = encodeURIComponent(message);
 
   window.location.href =
     'mailto:TintMastersOnTheGo@gmail.com?subject=' + subject + '&body=' + body;
